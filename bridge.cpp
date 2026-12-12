@@ -162,6 +162,7 @@ void mango::start(void) {
 
 void mango::stop(void) {
     cntnr_m.emulator->Stop(false, true);
+    cntnr_m.sink->Stop();
     
     cntnr_m.thread.request_stop();
     if (cntnr_m.thread.joinable())
